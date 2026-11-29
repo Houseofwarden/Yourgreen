@@ -12,8 +12,10 @@
         <p>Bring nature home</p>
         <nav>
             <a href="#home">Home</a>
+            <a href="#quiz">Plant Quiz</a>
             <a href="#plants">Plants</a>
             <a href="#accessories">Accessories</a>
+            <a href="#pairing">Planter Selector</a>
             <a href="#care">Care Tips</a>
         </nav>
     </header>
@@ -24,40 +26,139 @@
         <p>Explore indoor plants, pots and simple plant care tips for your home.</p>
     </section>
 
+    <section id="quiz">
+        <h2>Plant Diagnostic Quiz</h2>
+        <form class="panel">
+            <h3>1. How much light is available?</h3>
+            <input type="radio" name="light" id="any-light" checked>
+            <label for="any-light">Any light</label>
+            <input type="radio" name="light" id="low-light">
+            <label for="low-light">Low Indirect Light</label>
+            <input type="radio" name="light" id="bright-light">
+            <label for="bright-light">Bright Balcony</label>
+
+            <h3>2. Do you need a pet-safe plant?</h3>
+            <input type="checkbox" id="pet-safe">
+            <label for="pet-safe">Pet-Safe Non-Toxic (cats and dogs)</label>
+
+            <h3>3. Do you prefer less frequent watering?</h3>
+            <input type="checkbox" id="easy-care">
+            <label for="easy-care">Low Maintenance</label>
+
+            <p><button type="reset">Reset quiz</button></p>
+            <div class="results">
+                <h3>Matching Plants</h3>
+                <p class="match low pet"><a href="spider.html">Spider Plant</a> - Beginner Friendly</p>
+                <p class="match low bright easy"><a href="snake.html">Snake Plant</a> - Beginner Friendly</p>
+                <p class="match low easy"><a href="pothos.html">Golden Pothos</a> - Beginner Friendly</p>
+                <p class="match low"><a href="peace-lily.html">Peace Lily</a> - Intermediate</p>
+                <p class="match "><a href="fern.html">Maidenhair Fern</a> - Plant Expert</p>
+                <p class="empty">No plant matches all your choices in this catalog.</p>
+            </div>
+        </form>
+    </section>
+
     <section id="plants">
         <h2>Indoor Plants</h2>
+        <p>Difficulty badges describe the care effort. Air-purification benefits in typical homes have no reliable plant-specific rating. <a href="https://pubmed.ncbi.nlm.nih.gov/31695112/">Read the research</a>.</p>
         <div class="card">
-            <img src="images/spider.png" alt="Spider plant">
+            <img src="images/spider.png" alt="Spider Plant">
             <h3>Spider Plant</h3>
+            <p class="badge">Beginner Friendly</p>
             <p>Green and cream leaves.</p>
             <p>Price: &#8377;299</p>
+            <p>Air-purification rating: Not established</p>
+            <a href="spider.html">View product and care guide</a>
         </div>
         <div class="card">
-            <img src="images/snake.png" alt="Snake plant">
+            <img src="images/snake.png" alt="Snake Plant">
             <h3>Snake Plant</h3>
+            <p class="badge">Beginner Friendly</p>
             <p>Tall, upright leaves.</p>
             <p>Price: &#8377;399</p>
+            <p>Air-purification rating: Not established</p>
+            <a href="snake.html">View product and care guide</a>
         </div>
         <div class="card">
-            <img src="images/pothos.png" alt="Golden pothos">
+            <img src="images/pothos.png" alt="Golden Pothos">
             <h3>Golden Pothos</h3>
+            <p class="badge">Beginner Friendly</p>
             <p>Beautiful trailing leaves.</p>
             <p>Price: &#8377;249</p>
+            <p>Air-purification rating: Not established</p>
+            <a href="pothos.html">View product and care guide</a>
+        </div>
+        <div class="card">
+            <h3>Peace Lily</h3>
+            <p class="badge">Intermediate</p>
+            <p>White flowers and glossy green foliage.</p>
+            <p>Price: &#8377;449</p>
+            <p>Air-purification rating: Not established</p>
+            <a href="peace-lily.html">View product and care guide</a>
+        </div>
+        <div class="card">
+            <h3>Maidenhair Fern</h3>
+            <p class="badge">Plant Expert</p>
+            <p>Delicate foliage that needs humidity.</p>
+            <p>Price: &#8377;499</p>
+            <p>Air-purification rating: Not established</p>
+            <a href="fern.html">View product and care guide</a>
         </div>
     </section>
 
     <section id="accessories">
         <h2>Plant Accessories</h2>
-        <div class="card">
+        <p>Sample prices and pot dimensions.</p>
+        <div class="card" id="ceramic">
             <img src="images/ceramic.png" alt="Ceramic pot">
             <h3>Ceramic Pot</h3>
+            <p>16 cm pot with drainage holes.</p>
             <p>Price: &#8377;199</p>
         </div>
-        <div class="card">
+        <div class="card" id="tray">
             <img src="images/tray.png" alt="Drainage tray">
             <h3>Drainage Tray</h3>
+            <p>20 cm usable inner diameter.</p>
             <p>Price: &#8377;99</p>
         </div>
+        <div class="card" id="macrame">
+            <img src="images/macrame.png" alt="Hanging macrame">
+            <h3>Hanging Macrame</h3>
+            <p>For trailing plants in 12-16 cm pots.</p>
+            <p>Price: &#8377;249</p>
+        </div>
+    </section>
+
+    <section id="pairing">
+        <h2>Pot and Planter Pairing Selector</h2>
+        <form class="panel">
+            <h3>Choose your plant</h3>
+            <input type="radio" name="plant" id="pair-spider" checked>
+            <label for="pair-spider">Spider Plant</label><br>
+            <input type="radio" name="plant" id="pair-snake" class="upright">
+            <label for="pair-snake">Snake Plant</label><br>
+            <input type="radio" name="plant" id="pair-pothos">
+            <label for="pair-pothos">Golden Pothos</label><br>
+            <input type="radio" name="plant" id="pair-lily" class="upright">
+            <label for="pair-lily">Peace Lily</label><br>
+            <input type="radio" name="plant" id="pair-fern" class="upright">
+            <label for="pair-fern">Maidenhair Fern</label>
+            <h3>Choose current pot diameter</h3>
+            <input type="radio" name="size" id="size12" checked>
+            <label for="size12">12 cm</label>
+            <input type="radio" name="size" id="size16">
+            <label for="size16">16 cm</label>
+            <input type="radio" name="size" id="size20">
+            <label for="size20">20 cm</label>
+            <p><button type="reset">Reset selector</button></p>
+            <div class="pair-results">
+                <h3>Matching Accessories</h3>
+                <p class="pot-match"><a href="#ceramic">Ceramic pot (16 cm)</a> - upgrade from 12 cm or replace a 16 cm pot.</p>
+                <p><a href="#tray">Drainage tray (20 cm)</a> - fits pots up to 20 cm.</p>
+                <p class="hang-match"><a href="#macrame">Hanging macrame</a> - fits trailing plants in 12-16 cm pots.</p>
+                <p>Measure the outside base of the pot and check fit before buying.</p>
+            </div>
+        </form>
     </section>
 
     <section id="care">
@@ -68,6 +169,8 @@
             <li>Use pots with drainage holes.</li>
             <li>Remove dried leaves regularly.</li>
         </ul>
+        <p>Open a plant's product page for its watering and sunlight accordions.</p>
+        <p><a href="#plants">Browse plant care guides</a></p>
     </section>
 
     <footer>

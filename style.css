@@ -31,6 +31,8 @@ section {
 
 .card {
     display: inline-block;
+    vertical-align: top;
+    box-sizing: border-box;
     background-color: white;
     border: 1px solid #b8c8b6;
     width: 220px;
@@ -48,3 +50,66 @@ ul {
     text-align: left;
     line-height: 1.8;
 }
+
+/* Basic styling for the quiz, selector and product pages */
+.panel {
+    background-color: white;
+    border: 1px solid #b8c8b6;
+    padding: 18px;
+    max-width: 650px;
+    margin: auto;
+    text-align: left;
+}
+
+.badge {
+    display: inline-block;
+    background-color: #dcebd5;
+    padding: 5px 10px;
+    font-weight: bold;
+}
+
+.product-image {
+    width: 320px;
+    max-width: 100%;
+}
+
+details {
+    padding: 10px;
+    border: 1px solid #b8c8b6;
+    margin-bottom: 10px;
+}
+
+summary, button {
+    cursor: pointer;
+}
+
+.results, .pair-results {
+    border-top: 1px solid #b8c8b6;
+    padding-top: 10px;
+}
+
+/* :checked selects the chosen answer. The ~ symbol finds the results. */
+#low-light:checked ~ .results .match:not(.low),
+#bright-light:checked ~ .results .match:not(.bright),
+#pet-safe:checked ~ .results .match:not(.pet),
+#easy-care:checked ~ .results .match:not(.easy) {
+    display: none;
+}
+
+/* Show an empty message only for combinations with no catalog match. */
+.empty {
+    display: none;
+}
+
+#pet-safe:checked ~ #easy-care:checked ~ .results .empty,
+#bright-light:checked ~ #pet-safe:checked ~ .results .empty {
+    display: block;
+}
+
+/* The selected plant and pot size control the displayed accessories. */
+.upright:checked ~ .pair-results .hang-match,
+#size20:checked ~ .pair-results .hang-match,
+#size20:checked ~ .pair-results .pot-match {
+    display: none;
+}
+
